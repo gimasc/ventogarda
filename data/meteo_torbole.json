@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:15:43.376112+00:00",
+  "generated_at": "2026-12-03T18:15:39.885317+00:00",
   "localita": "torbole",
   "meteo": {
     "time": [
@@ -389,8 +389,6 @@
       0,
       0,
       0,
-      null,
-      null,
       0,
       0,
       0,
@@ -500,17 +498,19 @@
       0,
       0,
       0,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
     ],
     "mm": [
       0.0,
