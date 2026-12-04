@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:44:40.185325+00:00",
+  "generated_at": "2026-12-04T18:08:24.952575+00:00",
   "source": "DWD MOSMIX-L",
   "parameter": "PPPP",
   "stations": {
@@ -9,1486 +9,1486 @@
   "formula": "delta_hpa = brescia_ghedi_hpa - bolzano_hpa",
   "rows": [
     {
-      "time": "2026-12-04T04:00:00.000Z",
-      "bolzano_hpa": 1037.9,
-      "ghedi_hpa": 1035.6,
-      "delta_hpa": -2.3
-    },
-    {
-      "time": "2026-12-04T05:00:00.000Z",
-      "bolzano_hpa": 1037.9,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": -2.5
-    },
-    {
-      "time": "2026-12-04T06:00:00.000Z",
-      "bolzano_hpa": 1038.2,
-      "ghedi_hpa": 1035.3,
-      "delta_hpa": -2.9
-    },
-    {
-      "time": "2026-12-04T07:00:00.000Z",
-      "bolzano_hpa": 1038.4,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": -3.0
-    },
-    {
-      "time": "2026-12-04T08:00:00.000Z",
-      "bolzano_hpa": 1038.5,
-      "ghedi_hpa": 1035.6,
-      "delta_hpa": -2.9
-    },
-    {
-      "time": "2026-12-04T09:00:00.000Z",
-      "bolzano_hpa": 1038.3,
-      "ghedi_hpa": 1035.7,
-      "delta_hpa": -2.6
-    },
-    {
-      "time": "2026-12-04T10:00:00.000Z",
-      "bolzano_hpa": 1037.7,
-      "ghedi_hpa": 1035.7,
-      "delta_hpa": -2.0
-    },
-    {
-      "time": "2026-12-04T11:00:00.000Z",
-      "bolzano_hpa": 1037.0,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-04T12:00:00.000Z",
-      "bolzano_hpa": 1035.9,
-      "ghedi_hpa": 1034.9,
-      "delta_hpa": -1.0
-    },
-    {
-      "time": "2026-12-04T13:00:00.000Z",
-      "bolzano_hpa": 1035.2,
-      "ghedi_hpa": 1034.3,
-      "delta_hpa": -0.9
-    },
-    {
-      "time": "2026-12-04T14:00:00.000Z",
-      "bolzano_hpa": 1034.7,
-      "ghedi_hpa": 1033.6,
-      "delta_hpa": -1.1
-    },
-    {
-      "time": "2026-12-04T15:00:00.000Z",
-      "bolzano_hpa": 1034.5,
-      "ghedi_hpa": 1033.5,
-      "delta_hpa": -1.0
-    },
-    {
       "time": "2026-12-04T16:00:00.000Z",
       "bolzano_hpa": 1034.6,
-      "ghedi_hpa": 1033.3,
-      "delta_hpa": -1.3
+      "ghedi_hpa": 1033.6,
+      "delta_hpa": -1.0
     },
     {
       "time": "2026-12-04T17:00:00.000Z",
-      "bolzano_hpa": 1034.7,
-      "ghedi_hpa": 1033.3,
-      "delta_hpa": -1.4
+      "bolzano_hpa": 1034.6,
+      "ghedi_hpa": 1033.5,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-04T18:00:00.000Z",
-      "bolzano_hpa": 1035.1,
-      "ghedi_hpa": 1033.3,
+      "bolzano_hpa": 1035.4,
+      "ghedi_hpa": 1033.6,
       "delta_hpa": -1.8
     },
     {
       "time": "2026-12-04T19:00:00.000Z",
-      "bolzano_hpa": 1035.0,
-      "ghedi_hpa": 1033.2,
-      "delta_hpa": -1.8
+      "bolzano_hpa": 1035.4,
+      "ghedi_hpa": 1033.4,
+      "delta_hpa": -2.0
     },
     {
       "time": "2026-12-04T20:00:00.000Z",
-      "bolzano_hpa": 1035.1,
-      "ghedi_hpa": 1033.0,
+      "bolzano_hpa": 1035.2,
+      "ghedi_hpa": 1033.1,
       "delta_hpa": -2.1
     },
     {
       "time": "2026-12-04T21:00:00.000Z",
       "bolzano_hpa": 1035.0,
-      "ghedi_hpa": 1032.8,
-      "delta_hpa": -2.2
+      "ghedi_hpa": 1033.0,
+      "delta_hpa": -2.0
     },
     {
       "time": "2026-12-04T22:00:00.000Z",
-      "bolzano_hpa": 1034.9,
-      "ghedi_hpa": 1032.6,
+      "bolzano_hpa": 1035.2,
+      "ghedi_hpa": 1032.9,
       "delta_hpa": -2.3
     },
     {
       "time": "2026-12-04T23:00:00.000Z",
-      "bolzano_hpa": 1035.0,
-      "ghedi_hpa": 1032.6,
+      "bolzano_hpa": 1035.1,
+      "ghedi_hpa": 1032.7,
       "delta_hpa": -2.4
     },
     {
       "time": "2026-12-05T00:00:00.000Z",
-      "bolzano_hpa": 1034.9,
-      "ghedi_hpa": 1032.5,
-      "delta_hpa": -2.4
+      "bolzano_hpa": 1034.6,
+      "ghedi_hpa": 1032.4,
+      "delta_hpa": -2.2
     },
     {
       "time": "2026-12-05T01:00:00.000Z",
-      "bolzano_hpa": 1034.7,
-      "ghedi_hpa": 1032.2,
-      "delta_hpa": -2.5
+      "bolzano_hpa": 1034.6,
+      "ghedi_hpa": 1032.3,
+      "delta_hpa": -2.3
     },
     {
       "time": "2026-12-05T02:00:00.000Z",
-      "bolzano_hpa": 1034.3,
+      "bolzano_hpa": 1034.5,
       "ghedi_hpa": 1032.1,
-      "delta_hpa": -2.2
+      "delta_hpa": -2.4
     },
     {
       "time": "2026-12-05T03:00:00.000Z",
-      "bolzano_hpa": 1034.4,
+      "bolzano_hpa": 1034.2,
       "ghedi_hpa": 1031.9,
-      "delta_hpa": -2.5
+      "delta_hpa": -2.3
     },
     {
       "time": "2026-12-05T04:00:00.000Z",
-      "bolzano_hpa": 1034.4,
-      "ghedi_hpa": 1031.7,
-      "delta_hpa": -2.7
+      "bolzano_hpa": 1034.3,
+      "ghedi_hpa": 1031.8,
+      "delta_hpa": -2.5
     },
     {
       "time": "2026-12-05T05:00:00.000Z",
-      "bolzano_hpa": 1034.5,
+      "bolzano_hpa": 1034.2,
       "ghedi_hpa": 1031.7,
-      "delta_hpa": -2.8
+      "delta_hpa": -2.5
     },
     {
       "time": "2026-12-05T06:00:00.000Z",
-      "bolzano_hpa": 1034.7,
-      "ghedi_hpa": 1031.8,
-      "delta_hpa": -2.9
+      "bolzano_hpa": 1034.4,
+      "ghedi_hpa": 1031.6,
+      "delta_hpa": -2.8
     },
     {
       "time": "2026-12-05T07:00:00.000Z",
-      "bolzano_hpa": 1034.5,
-      "ghedi_hpa": 1031.8,
-      "delta_hpa": -2.7
-    },
-    {
-      "time": "2026-12-05T08:00:00.000Z",
-      "bolzano_hpa": 1034.4,
-      "ghedi_hpa": 1031.8,
+      "bolzano_hpa": 1034.3,
+      "ghedi_hpa": 1031.7,
       "delta_hpa": -2.6
     },
     {
-      "time": "2026-12-05T09:00:00.000Z",
+      "time": "2026-12-05T08:00:00.000Z",
       "bolzano_hpa": 1034.1,
-      "ghedi_hpa": 1031.9,
-      "delta_hpa": -2.2
+      "ghedi_hpa": 1031.7,
+      "delta_hpa": -2.4
+    },
+    {
+      "time": "2026-12-05T09:00:00.000Z",
+      "bolzano_hpa": 1033.8,
+      "ghedi_hpa": 1031.7,
+      "delta_hpa": -2.1
     },
     {
       "time": "2026-12-05T10:00:00.000Z",
       "bolzano_hpa": 1033.3,
-      "ghedi_hpa": 1031.8,
-      "delta_hpa": -1.5
+      "ghedi_hpa": 1031.9,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-05T11:00:00.000Z",
-      "bolzano_hpa": 1032.6,
+      "bolzano_hpa": 1032.5,
       "ghedi_hpa": 1031.8,
-      "delta_hpa": -0.8
+      "delta_hpa": -0.7
     },
     {
       "time": "2026-12-05T12:00:00.000Z",
-      "bolzano_hpa": 1031.9,
-      "ghedi_hpa": 1031.4,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1031.7,
+      "ghedi_hpa": 1031.7,
+      "delta_hpa": 0.0
     },
     {
       "time": "2026-12-05T13:00:00.000Z",
-      "bolzano_hpa": 1031.2,
-      "ghedi_hpa": 1031.2,
+      "bolzano_hpa": 1031.3,
+      "ghedi_hpa": 1031.3,
       "delta_hpa": 0.0
     },
     {
       "time": "2026-12-05T14:00:00.000Z",
-      "bolzano_hpa": 1030.7,
-      "ghedi_hpa": 1030.9,
+      "bolzano_hpa": 1030.8,
+      "ghedi_hpa": 1031.0,
       "delta_hpa": 0.2
     },
     {
       "time": "2026-12-05T15:00:00.000Z",
-      "bolzano_hpa": 1030.7,
+      "bolzano_hpa": 1030.8,
       "ghedi_hpa": 1030.8,
-      "delta_hpa": 0.1
+      "delta_hpa": 0.0
     },
     {
       "time": "2026-12-05T16:00:00.000Z",
-      "bolzano_hpa": 1031.2,
-      "ghedi_hpa": 1030.8,
-      "delta_hpa": -0.4
+      "bolzano_hpa": 1031.1,
+      "ghedi_hpa": 1030.9,
+      "delta_hpa": -0.2
     },
     {
       "time": "2026-12-05T17:00:00.000Z",
-      "bolzano_hpa": 1031.5,
-      "ghedi_hpa": 1031.0,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1031.6,
+      "ghedi_hpa": 1031.2,
+      "delta_hpa": -0.4
     },
     {
       "time": "2026-12-05T18:00:00.000Z",
-      "bolzano_hpa": 1031.9,
-      "ghedi_hpa": 1031.3,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-05T19:00:00.000Z",
       "bolzano_hpa": 1032.4,
       "ghedi_hpa": 1031.5,
       "delta_hpa": -0.9
     },
     {
-      "time": "2026-12-05T20:00:00.000Z",
-      "bolzano_hpa": 1032.9,
+      "time": "2026-12-05T19:00:00.000Z",
+      "bolzano_hpa": 1032.6,
       "ghedi_hpa": 1031.8,
-      "delta_hpa": -1.1
+      "delta_hpa": -0.8
     },
     {
-      "time": "2026-12-05T21:00:00.000Z",
-      "bolzano_hpa": 1032.9,
-      "ghedi_hpa": 1031.9,
-      "delta_hpa": -1.0
-    },
-    {
-      "time": "2026-12-05T22:00:00.000Z",
-      "bolzano_hpa": 1033.2,
-      "ghedi_hpa": 1032.3,
+      "time": "2026-12-05T20:00:00.000Z",
+      "bolzano_hpa": 1033.1,
+      "ghedi_hpa": 1032.2,
       "delta_hpa": -0.9
     },
     {
-      "time": "2026-12-05T23:00:00.000Z",
+      "time": "2026-12-05T21:00:00.000Z",
+      "bolzano_hpa": 1033.3,
+      "ghedi_hpa": 1032.4,
+      "delta_hpa": -0.9
+    },
+    {
+      "time": "2026-12-05T22:00:00.000Z",
       "bolzano_hpa": 1033.8,
-      "ghedi_hpa": 1032.5,
-      "delta_hpa": -1.3
+      "ghedi_hpa": 1032.8,
+      "delta_hpa": -1.0
+    },
+    {
+      "time": "2026-12-05T23:00:00.000Z",
+      "bolzano_hpa": 1034.1,
+      "ghedi_hpa": 1033.1,
+      "delta_hpa": -1.0
     },
     {
       "time": "2026-12-06T00:00:00.000Z",
-      "bolzano_hpa": 1034.0,
-      "ghedi_hpa": 1032.8,
-      "delta_hpa": -1.2
+      "bolzano_hpa": 1034.2,
+      "ghedi_hpa": 1033.3,
+      "delta_hpa": -0.9
     },
     {
       "time": "2026-12-06T01:00:00.000Z",
-      "bolzano_hpa": 1034.0,
-      "ghedi_hpa": 1032.9,
-      "delta_hpa": -1.1
+      "bolzano_hpa": 1034.7,
+      "ghedi_hpa": 1033.5,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-06T02:00:00.000Z",
-      "bolzano_hpa": 1034.2,
-      "ghedi_hpa": 1033.1,
+      "bolzano_hpa": 1034.7,
+      "ghedi_hpa": 1033.6,
       "delta_hpa": -1.1
     },
     {
       "time": "2026-12-06T03:00:00.000Z",
-      "bolzano_hpa": 1034.2,
-      "ghedi_hpa": 1033.1,
+      "bolzano_hpa": 1034.7,
+      "ghedi_hpa": 1033.6,
       "delta_hpa": -1.1
     },
     {
       "time": "2026-12-06T04:00:00.000Z",
-      "bolzano_hpa": 1034.2,
-      "ghedi_hpa": 1033.3,
-      "delta_hpa": -0.9
+      "bolzano_hpa": 1034.9,
+      "ghedi_hpa": 1033.9,
+      "delta_hpa": -1.0
     },
     {
       "time": "2026-12-06T05:00:00.000Z",
-      "bolzano_hpa": 1034.7,
-      "ghedi_hpa": 1033.7,
-      "delta_hpa": -1.0
+      "bolzano_hpa": 1035.2,
+      "ghedi_hpa": 1034.1,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-06T06:00:00.000Z",
-      "bolzano_hpa": 1035.0,
-      "ghedi_hpa": 1034.0,
-      "delta_hpa": -1.0
+      "bolzano_hpa": 1035.5,
+      "ghedi_hpa": 1034.3,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-06T07:00:00.000Z",
-      "bolzano_hpa": 1035.2,
-      "ghedi_hpa": 1034.4,
-      "delta_hpa": -0.8
+      "bolzano_hpa": 1035.8,
+      "ghedi_hpa": 1034.7,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-06T08:00:00.000Z",
-      "bolzano_hpa": 1035.5,
+      "bolzano_hpa": 1035.9,
       "ghedi_hpa": 1034.8,
-      "delta_hpa": -0.7
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-06T09:00:00.000Z",
-      "bolzano_hpa": 1035.6,
+      "bolzano_hpa": 1036.2,
       "ghedi_hpa": 1035.0,
-      "delta_hpa": -0.6
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-06T10:00:00.000Z",
-      "bolzano_hpa": 1035.7,
+      "bolzano_hpa": 1035.8,
       "ghedi_hpa": 1035.3,
-      "delta_hpa": -0.4
+      "delta_hpa": -0.5
     },
     {
       "time": "2026-12-06T11:00:00.000Z",
-      "bolzano_hpa": 1035.0,
+      "bolzano_hpa": 1035.3,
       "ghedi_hpa": 1035.4,
-      "delta_hpa": 0.4
+      "delta_hpa": 0.1
     },
     {
       "time": "2026-12-06T12:00:00.000Z",
-      "bolzano_hpa": 1034.6,
-      "ghedi_hpa": 1035.2,
-      "delta_hpa": 0.6
+      "bolzano_hpa": 1034.8,
+      "ghedi_hpa": 1035.1,
+      "delta_hpa": 0.3
     },
     {
       "time": "2026-12-06T13:00:00.000Z",
-      "bolzano_hpa": 1033.9,
+      "bolzano_hpa": 1034.2,
       "ghedi_hpa": 1034.9,
-      "delta_hpa": 1.0
+      "delta_hpa": 0.7
     },
     {
       "time": "2026-12-06T14:00:00.000Z",
-      "bolzano_hpa": 1033.9,
-      "ghedi_hpa": 1034.7,
+      "bolzano_hpa": 1033.7,
+      "ghedi_hpa": 1034.5,
       "delta_hpa": 0.8
     },
     {
       "time": "2026-12-06T15:00:00.000Z",
-      "bolzano_hpa": 1034.2,
-      "ghedi_hpa": 1034.4,
-      "delta_hpa": 0.2
+      "bolzano_hpa": 1033.9,
+      "ghedi_hpa": 1034.5,
+      "delta_hpa": 0.6
     },
     {
       "time": "2026-12-06T16:00:00.000Z",
-      "bolzano_hpa": 1034.2,
+      "bolzano_hpa": 1034.1,
       "ghedi_hpa": 1034.6,
-      "delta_hpa": 0.4
+      "delta_hpa": 0.5
     },
     {
       "time": "2026-12-06T17:00:00.000Z",
-      "bolzano_hpa": 1034.5,
-      "ghedi_hpa": 1034.8,
-      "delta_hpa": 0.3
+      "bolzano_hpa": 1034.4,
+      "ghedi_hpa": 1035.0,
+      "delta_hpa": 0.6
     },
     {
       "time": "2026-12-06T18:00:00.000Z",
       "bolzano_hpa": 1035.1,
-      "ghedi_hpa": 1035.1,
-      "delta_hpa": 0.0
-    },
-    {
-      "time": "2026-12-06T19:00:00.000Z",
-      "bolzano_hpa": 1035.6,
-      "ghedi_hpa": 1035.3,
-      "delta_hpa": -0.3
-    },
-    {
-      "time": "2026-12-06T20:00:00.000Z",
-      "bolzano_hpa": 1036.0,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-06T21:00:00.000Z",
-      "bolzano_hpa": 1036.2,
-      "ghedi_hpa": 1035.6,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-06T22:00:00.000Z",
-      "bolzano_hpa": 1036.3,
-      "ghedi_hpa": 1035.8,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-06T23:00:00.000Z",
-      "bolzano_hpa": 1036.2,
-      "ghedi_hpa": 1035.8,
-      "delta_hpa": -0.4
-    },
-    {
-      "time": "2026-12-07T00:00:00.000Z",
-      "bolzano_hpa": 1036.3,
-      "ghedi_hpa": 1035.8,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-07T01:00:00.000Z",
-      "bolzano_hpa": 1035.8,
-      "ghedi_hpa": 1035.7,
-      "delta_hpa": -0.1
-    },
-    {
-      "time": "2026-12-07T02:00:00.000Z",
-      "bolzano_hpa": 1035.6,
-      "ghedi_hpa": 1035.7,
+      "ghedi_hpa": 1035.2,
       "delta_hpa": 0.1
     },
     {
+      "time": "2026-12-06T19:00:00.000Z",
+      "bolzano_hpa": 1035.5,
+      "ghedi_hpa": 1035.6,
+      "delta_hpa": 0.1
+    },
+    {
+      "time": "2026-12-06T20:00:00.000Z",
+      "bolzano_hpa": 1036.2,
+      "ghedi_hpa": 1036.0,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-06T21:00:00.000Z",
+      "bolzano_hpa": 1036.5,
+      "ghedi_hpa": 1036.1,
+      "delta_hpa": -0.4
+    },
+    {
+      "time": "2026-12-06T22:00:00.000Z",
+      "bolzano_hpa": 1036.9,
+      "ghedi_hpa": 1036.3,
+      "delta_hpa": -0.6
+    },
+    {
+      "time": "2026-12-06T23:00:00.000Z",
+      "bolzano_hpa": 1037.0,
+      "ghedi_hpa": 1036.3,
+      "delta_hpa": -0.7
+    },
+    {
+      "time": "2026-12-07T00:00:00.000Z",
+      "bolzano_hpa": 1037.3,
+      "ghedi_hpa": 1036.3,
+      "delta_hpa": -1.0
+    },
+    {
+      "time": "2026-12-07T01:00:00.000Z",
+      "bolzano_hpa": 1037.0,
+      "ghedi_hpa": 1036.4,
+      "delta_hpa": -0.6
+    },
+    {
+      "time": "2026-12-07T02:00:00.000Z",
+      "bolzano_hpa": 1036.8,
+      "ghedi_hpa": 1036.4,
+      "delta_hpa": -0.4
+    },
+    {
       "time": "2026-12-07T03:00:00.000Z",
-      "bolzano_hpa": 1035.8,
-      "ghedi_hpa": 1035.5,
-      "delta_hpa": -0.3
+      "bolzano_hpa": 1036.9,
+      "ghedi_hpa": 1036.5,
+      "delta_hpa": -0.4
     },
     {
       "time": "2026-12-07T04:00:00.000Z",
+      "bolzano_hpa": 1036.8,
+      "ghedi_hpa": 1036.3,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-07T05:00:00.000Z",
+      "bolzano_hpa": 1036.8,
+      "ghedi_hpa": 1036.4,
+      "delta_hpa": -0.4
+    },
+    {
+      "time": "2026-12-07T06:00:00.000Z",
+      "bolzano_hpa": 1036.9,
+      "ghedi_hpa": 1036.5,
+      "delta_hpa": -0.4
+    },
+    {
+      "time": "2026-12-07T07:00:00.000Z",
+      "bolzano_hpa": 1037.2,
+      "ghedi_hpa": 1036.5,
+      "delta_hpa": -0.7
+    },
+    {
+      "time": "2026-12-07T08:00:00.000Z",
+      "bolzano_hpa": 1037.5,
+      "ghedi_hpa": 1036.7,
+      "delta_hpa": -0.8
+    },
+    {
+      "time": "2026-12-07T09:00:00.000Z",
+      "bolzano_hpa": 1037.7,
+      "ghedi_hpa": 1036.9,
+      "delta_hpa": -0.8
+    },
+    {
+      "time": "2026-12-07T10:00:00.000Z",
+      "bolzano_hpa": 1037.3,
+      "ghedi_hpa": 1036.9,
+      "delta_hpa": -0.4
+    },
+    {
+      "time": "2026-12-07T11:00:00.000Z",
+      "bolzano_hpa": 1036.4,
+      "ghedi_hpa": 1036.9,
+      "delta_hpa": 0.5
+    },
+    {
+      "time": "2026-12-07T12:00:00.000Z",
+      "bolzano_hpa": 1036.1,
+      "ghedi_hpa": 1036.6,
+      "delta_hpa": 0.5
+    },
+    {
+      "time": "2026-12-07T13:00:00.000Z",
+      "bolzano_hpa": 1035.4,
+      "ghedi_hpa": 1036.1,
+      "delta_hpa": 0.7
+    },
+    {
+      "time": "2026-12-07T14:00:00.000Z",
+      "bolzano_hpa": 1035.1,
+      "ghedi_hpa": 1035.7,
+      "delta_hpa": 0.6
+    },
+    {
+      "time": "2026-12-07T15:00:00.000Z",
+      "bolzano_hpa": 1035.3,
+      "ghedi_hpa": 1035.7,
+      "delta_hpa": 0.4
+    },
+    {
+      "time": "2026-12-07T16:00:00.000Z",
       "bolzano_hpa": 1035.5,
       "ghedi_hpa": 1035.5,
       "delta_hpa": 0.0
     },
     {
-      "time": "2026-12-07T05:00:00.000Z",
-      "bolzano_hpa": 1035.7,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": -0.3
-    },
-    {
-      "time": "2026-12-07T06:00:00.000Z",
-      "bolzano_hpa": 1036.0,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-07T07:00:00.000Z",
-      "bolzano_hpa": 1036.9,
-      "ghedi_hpa": 1035.6,
-      "delta_hpa": -1.3
-    },
-    {
-      "time": "2026-12-07T08:00:00.000Z",
-      "bolzano_hpa": 1037.0,
-      "ghedi_hpa": 1035.8,
-      "delta_hpa": -1.2
-    },
-    {
-      "time": "2026-12-07T09:00:00.000Z",
-      "bolzano_hpa": 1037.2,
-      "ghedi_hpa": 1036.0,
-      "delta_hpa": -1.2
-    },
-    {
-      "time": "2026-12-07T10:00:00.000Z",
-      "bolzano_hpa": 1036.5,
-      "ghedi_hpa": 1036.0,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-07T11:00:00.000Z",
-      "bolzano_hpa": 1035.9,
-      "ghedi_hpa": 1035.9,
-      "delta_hpa": 0.0
-    },
-    {
-      "time": "2026-12-07T12:00:00.000Z",
-      "bolzano_hpa": 1035.4,
-      "ghedi_hpa": 1035.7,
-      "delta_hpa": 0.3
-    },
-    {
-      "time": "2026-12-07T13:00:00.000Z",
-      "bolzano_hpa": 1035.1,
-      "ghedi_hpa": 1035.4,
-      "delta_hpa": 0.3
-    },
-    {
-      "time": "2026-12-07T14:00:00.000Z",
-      "bolzano_hpa": 1035.1,
-      "ghedi_hpa": 1035.1,
-      "delta_hpa": 0.0
-    },
-    {
-      "time": "2026-12-07T15:00:00.000Z",
-      "bolzano_hpa": 1035.2,
-      "ghedi_hpa": 1035.0,
-      "delta_hpa": -0.2
-    },
-    {
-      "time": "2026-12-07T16:00:00.000Z",
-      "bolzano_hpa": 1035.2,
-      "ghedi_hpa": 1035.1,
-      "delta_hpa": -0.1
-    },
-    {
       "time": "2026-12-07T17:00:00.000Z",
-      "bolzano_hpa": 1035.7,
-      "ghedi_hpa": 1035.3,
+      "bolzano_hpa": 1036.0,
+      "ghedi_hpa": 1035.6,
       "delta_hpa": -0.4
     },
     {
       "time": "2026-12-07T18:00:00.000Z",
-      "bolzano_hpa": 1036.1,
-      "ghedi_hpa": 1035.6,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-07T19:00:00.000Z",
-      "bolzano_hpa": 1036.3,
-      "ghedi_hpa": 1035.6,
+      "bolzano_hpa": 1036.4,
+      "ghedi_hpa": 1035.7,
       "delta_hpa": -0.7
     },
     {
-      "time": "2026-12-07T20:00:00.000Z",
-      "bolzano_hpa": 1036.3,
-      "ghedi_hpa": 1035.8,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-07T21:00:00.000Z",
+      "time": "2026-12-07T19:00:00.000Z",
       "bolzano_hpa": 1036.6,
       "ghedi_hpa": 1035.8,
       "delta_hpa": -0.8
     },
     {
-      "time": "2026-12-07T22:00:00.000Z",
-      "bolzano_hpa": 1036.7,
-      "ghedi_hpa": 1035.8,
-      "delta_hpa": -0.9
-    },
-    {
-      "time": "2026-12-07T23:00:00.000Z",
+      "time": "2026-12-07T20:00:00.000Z",
       "bolzano_hpa": 1036.6,
       "ghedi_hpa": 1035.7,
       "delta_hpa": -0.9
     },
     {
-      "time": "2026-12-08T00:00:00.000Z",
-      "bolzano_hpa": 1036.1,
+      "time": "2026-12-07T21:00:00.000Z",
+      "bolzano_hpa": 1036.7,
+      "ghedi_hpa": 1035.7,
+      "delta_hpa": -1.0
+    },
+    {
+      "time": "2026-12-07T22:00:00.000Z",
+      "bolzano_hpa": 1036.7,
       "ghedi_hpa": 1035.5,
-      "delta_hpa": -0.6
+      "delta_hpa": -1.2
+    },
+    {
+      "time": "2026-12-07T23:00:00.000Z",
+      "bolzano_hpa": 1036.6,
+      "ghedi_hpa": 1035.5,
+      "delta_hpa": -1.1
+    },
+    {
+      "time": "2026-12-08T00:00:00.000Z",
+      "bolzano_hpa": 1036.3,
+      "ghedi_hpa": 1035.2,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-08T01:00:00.000Z",
-      "bolzano_hpa": 1035.6,
-      "ghedi_hpa": 1035.1,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1036.0,
+      "ghedi_hpa": 1034.8,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-08T02:00:00.000Z",
-      "bolzano_hpa": 1035.1,
-      "ghedi_hpa": 1034.7,
-      "delta_hpa": -0.4
+      "bolzano_hpa": 1035.6,
+      "ghedi_hpa": 1034.4,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-08T03:00:00.000Z",
-      "bolzano_hpa": 1034.7,
-      "ghedi_hpa": 1034.2,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1035.2,
+      "ghedi_hpa": 1033.9,
+      "delta_hpa": -1.3
     },
     {
       "time": "2026-12-08T04:00:00.000Z",
-      "bolzano_hpa": 1034.3,
-      "ghedi_hpa": 1033.9,
-      "delta_hpa": -0.4
+      "bolzano_hpa": 1034.6,
+      "ghedi_hpa": 1033.3,
+      "delta_hpa": -1.3
     },
     {
       "time": "2026-12-08T05:00:00.000Z",
-      "bolzano_hpa": 1033.9,
-      "ghedi_hpa": 1033.7,
-      "delta_hpa": -0.2
+      "bolzano_hpa": 1034.4,
+      "ghedi_hpa": 1032.9,
+      "delta_hpa": -1.5
     },
     {
       "time": "2026-12-08T06:00:00.000Z",
-      "bolzano_hpa": 1033.9,
-      "ghedi_hpa": 1033.3,
-      "delta_hpa": -0.6
+      "bolzano_hpa": 1034.0,
+      "ghedi_hpa": 1032.4,
+      "delta_hpa": -1.6
     },
     {
       "time": "2026-12-08T07:00:00.000Z",
       "bolzano_hpa": 1033.7,
-      "ghedi_hpa": 1033.0,
-      "delta_hpa": -0.7
+      "ghedi_hpa": 1032.0,
+      "delta_hpa": -1.7
     },
     {
       "time": "2026-12-08T08:00:00.000Z",
-      "bolzano_hpa": 1033.6,
-      "ghedi_hpa": 1032.5,
-      "delta_hpa": -1.1
+      "bolzano_hpa": 1033.7,
+      "ghedi_hpa": 1031.7,
+      "delta_hpa": -2.0
     },
     {
       "time": "2026-12-08T09:00:00.000Z",
-      "bolzano_hpa": 1033.3,
-      "ghedi_hpa": 1032.3,
-      "delta_hpa": -1.0
+      "bolzano_hpa": 1033.4,
+      "ghedi_hpa": 1031.5,
+      "delta_hpa": -1.9
     },
     {
       "time": "2026-12-08T10:00:00.000Z",
       "bolzano_hpa": 1032.5,
-      "ghedi_hpa": 1032.1,
-      "delta_hpa": -0.4
+      "ghedi_hpa": 1031.3,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-08T11:00:00.000Z",
-      "bolzano_hpa": 1031.4,
-      "ghedi_hpa": 1031.5,
-      "delta_hpa": 0.1
+      "bolzano_hpa": 1031.6,
+      "ghedi_hpa": 1030.9,
+      "delta_hpa": -0.7
     },
     {
       "time": "2026-12-08T12:00:00.000Z",
-      "bolzano_hpa": 1030.4,
-      "ghedi_hpa": 1030.6,
-      "delta_hpa": 0.2
+      "bolzano_hpa": 1030.9,
+      "ghedi_hpa": 1030.1,
+      "delta_hpa": -0.8
     },
     {
       "time": "2026-12-08T13:00:00.000Z",
-      "bolzano_hpa": 1029.7,
-      "ghedi_hpa": 1029.8,
-      "delta_hpa": 0.1
+      "bolzano_hpa": 1029.8,
+      "ghedi_hpa": 1029.3,
+      "delta_hpa": -0.5
     },
     {
       "time": "2026-12-08T14:00:00.000Z",
-      "bolzano_hpa": 1028.9,
-      "ghedi_hpa": 1029.0,
-      "delta_hpa": 0.1
+      "bolzano_hpa": 1029.4,
+      "ghedi_hpa": 1028.6,
+      "delta_hpa": -0.8
     },
     {
       "time": "2026-12-08T15:00:00.000Z",
-      "bolzano_hpa": 1028.4,
-      "ghedi_hpa": 1028.7,
-      "delta_hpa": 0.3
+      "bolzano_hpa": 1029.1,
+      "ghedi_hpa": 1028.2,
+      "delta_hpa": -0.9
     },
     {
       "time": "2026-12-08T16:00:00.000Z",
-      "bolzano_hpa": 1028.1,
-      "ghedi_hpa": 1028.4,
-      "delta_hpa": 0.3
+      "bolzano_hpa": 1029.0,
+      "ghedi_hpa": 1028.0,
+      "delta_hpa": -1.0
     },
     {
       "time": "2026-12-08T17:00:00.000Z",
-      "bolzano_hpa": 1027.8,
-      "ghedi_hpa": 1028.2,
-      "delta_hpa": 0.4
+      "bolzano_hpa": 1028.8,
+      "ghedi_hpa": 1027.7,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-08T18:00:00.000Z",
-      "bolzano_hpa": 1028.1,
-      "ghedi_hpa": 1027.8,
-      "delta_hpa": -0.3
+      "bolzano_hpa": 1029.0,
+      "ghedi_hpa": 1027.6,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-08T19:00:00.000Z",
-      "bolzano_hpa": 1028.0,
-      "ghedi_hpa": 1027.5,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1028.6,
+      "ghedi_hpa": 1027.3,
+      "delta_hpa": -1.3
     },
     {
       "time": "2026-12-08T20:00:00.000Z",
-      "bolzano_hpa": 1027.6,
-      "ghedi_hpa": 1027.4,
-      "delta_hpa": -0.2
+      "bolzano_hpa": 1028.7,
+      "ghedi_hpa": 1027.2,
+      "delta_hpa": -1.5
     },
     {
       "time": "2026-12-08T21:00:00.000Z",
-      "bolzano_hpa": 1027.5,
+      "bolzano_hpa": 1028.3,
       "ghedi_hpa": 1027.2,
-      "delta_hpa": -0.3
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-08T22:00:00.000Z",
-      "bolzano_hpa": 1027.2,
-      "ghedi_hpa": 1027.1,
-      "delta_hpa": -0.1
+      "bolzano_hpa": 1027.4,
+      "ghedi_hpa": 1026.8,
+      "delta_hpa": -0.6
     },
     {
       "time": "2026-12-08T23:00:00.000Z",
-      "bolzano_hpa": 1026.7,
-      "ghedi_hpa": 1027.0,
-      "delta_hpa": 0.3
+      "bolzano_hpa": 1027.7,
+      "ghedi_hpa": 1026.5,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-09T00:00:00.000Z",
-      "bolzano_hpa": 1026.1,
-      "ghedi_hpa": 1026.3,
-      "delta_hpa": 0.2
+      "bolzano_hpa": 1027.3,
+      "ghedi_hpa": 1026.2,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-09T01:00:00.000Z",
-      "bolzano_hpa": 1026.2,
-      "ghedi_hpa": 1025.8,
-      "delta_hpa": -0.4
+      "bolzano_hpa": 1026.8,
+      "ghedi_hpa": 1026.0,
+      "delta_hpa": -0.8
     },
     {
       "time": "2026-12-09T02:00:00.000Z",
-      "bolzano_hpa": 1025.4,
-      "ghedi_hpa": 1025.6,
-      "delta_hpa": 0.2
+      "bolzano_hpa": 1026.3,
+      "ghedi_hpa": 1025.7,
+      "delta_hpa": -0.6
     },
     {
       "time": "2026-12-09T03:00:00.000Z",
-      "bolzano_hpa": 1024.9,
-      "ghedi_hpa": 1025.3,
-      "delta_hpa": 0.4
+      "bolzano_hpa": 1026.0,
+      "ghedi_hpa": 1025.2,
+      "delta_hpa": -0.8
     },
     {
       "time": "2026-12-09T04:00:00.000Z",
-      "bolzano_hpa": 1024.3,
-      "ghedi_hpa": 1024.7,
-      "delta_hpa": 0.4
-    },
-    {
-      "time": "2026-12-09T05:00:00.000Z",
-      "bolzano_hpa": 1023.8,
-      "ghedi_hpa": 1024.3,
-      "delta_hpa": 0.5
-    },
-    {
-      "time": "2026-12-09T06:00:00.000Z",
-      "bolzano_hpa": 1024.0,
-      "ghedi_hpa": 1023.9,
-      "delta_hpa": -0.1
-    },
-    {
-      "time": "2026-12-09T07:00:00.000Z",
-      "bolzano_hpa": 1023.8,
-      "ghedi_hpa": 1023.9,
-      "delta_hpa": 0.1
-    },
-    {
-      "time": "2026-12-09T08:00:00.000Z",
-      "bolzano_hpa": 1023.8,
-      "ghedi_hpa": 1023.3,
+      "bolzano_hpa": 1025.7,
+      "ghedi_hpa": 1025.2,
       "delta_hpa": -0.5
     },
     {
+      "time": "2026-12-09T05:00:00.000Z",
+      "bolzano_hpa": 1025.1,
+      "ghedi_hpa": 1025.0,
+      "delta_hpa": -0.1
+    },
+    {
+      "time": "2026-12-09T06:00:00.000Z",
+      "bolzano_hpa": 1024.9,
+      "ghedi_hpa": 1024.4,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-09T07:00:00.000Z",
+      "bolzano_hpa": 1025.3,
+      "ghedi_hpa": 1024.4,
+      "delta_hpa": -0.9
+    },
+    {
+      "time": "2026-12-09T08:00:00.000Z",
+      "bolzano_hpa": 1024.8,
+      "ghedi_hpa": 1023.8,
+      "delta_hpa": -1.0
+    },
+    {
       "time": "2026-12-09T09:00:00.000Z",
-      "bolzano_hpa": 1023.7,
-      "ghedi_hpa": 1023.3,
-      "delta_hpa": -0.4
+      "bolzano_hpa": 1024.5,
+      "ghedi_hpa": 1023.8,
+      "delta_hpa": -0.7
     },
     {
       "time": "2026-12-09T10:00:00.000Z",
+      "bolzano_hpa": 1023.7,
+      "ghedi_hpa": 1023.5,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-09T11:00:00.000Z",
       "bolzano_hpa": 1022.7,
       "ghedi_hpa": 1023.0,
       "delta_hpa": 0.3
     },
     {
-      "time": "2026-12-09T11:00:00.000Z",
-      "bolzano_hpa": 1021.9,
-      "ghedi_hpa": 1022.7,
-      "delta_hpa": 0.8
-    },
-    {
       "time": "2026-12-09T12:00:00.000Z",
-      "bolzano_hpa": 1020.6,
-      "ghedi_hpa": 1022.3,
-      "delta_hpa": 1.7
+      "bolzano_hpa": 1021.4,
+      "ghedi_hpa": 1022.4,
+      "delta_hpa": 1.0
     },
     {
       "time": "2026-12-09T13:00:00.000Z",
-      "bolzano_hpa": 1020.1,
+      "bolzano_hpa": 1021.1,
       "ghedi_hpa": 1021.5,
-      "delta_hpa": 1.4
+      "delta_hpa": 0.4
     },
     {
       "time": "2026-12-09T14:00:00.000Z",
-      "bolzano_hpa": 1019.4,
-      "ghedi_hpa": 1021.0,
-      "delta_hpa": 1.6
+      "bolzano_hpa": 1020.7,
+      "ghedi_hpa": 1021.2,
+      "delta_hpa": 0.5
     },
     {
       "time": "2026-12-09T15:00:00.000Z",
-      "bolzano_hpa": 1019.2,
-      "ghedi_hpa": 1020.3,
-      "delta_hpa": 1.1
+      "bolzano_hpa": 1020.3,
+      "ghedi_hpa": 1020.9,
+      "delta_hpa": 0.6
     },
     {
       "time": "2026-12-09T16:00:00.000Z",
-      "bolzano_hpa": 1019.0,
-      "ghedi_hpa": 1020.1,
-      "delta_hpa": 1.1
+      "bolzano_hpa": 1020.1,
+      "ghedi_hpa": 1020.5,
+      "delta_hpa": 0.4
     },
     {
       "time": "2026-12-09T17:00:00.000Z",
-      "bolzano_hpa": 1019.1,
-      "ghedi_hpa": 1019.8,
-      "delta_hpa": 0.7
+      "bolzano_hpa": 1020.2,
+      "ghedi_hpa": 1020.3,
+      "delta_hpa": 0.1
     },
     {
       "time": "2026-12-09T18:00:00.000Z",
-      "bolzano_hpa": 1018.6,
-      "ghedi_hpa": 1019.7,
-      "delta_hpa": 1.1
+      "bolzano_hpa": 1019.8,
+      "ghedi_hpa": 1020.3,
+      "delta_hpa": 0.5
     },
     {
       "time": "2026-12-09T19:00:00.000Z",
-      "bolzano_hpa": 1019.0,
-      "ghedi_hpa": 1019.4,
-      "delta_hpa": 0.4
+      "bolzano_hpa": 1020.1,
+      "ghedi_hpa": 1019.9,
+      "delta_hpa": -0.2
     },
     {
       "time": "2026-12-09T20:00:00.000Z",
-      "bolzano_hpa": 1019.0,
-      "ghedi_hpa": 1019.4,
-      "delta_hpa": 0.4
+      "bolzano_hpa": 1020.0,
+      "ghedi_hpa": 1019.8,
+      "delta_hpa": -0.2
     },
     {
       "time": "2026-12-09T21:00:00.000Z",
-      "bolzano_hpa": 1018.8,
-      "ghedi_hpa": 1019.2,
-      "delta_hpa": 0.4
+      "bolzano_hpa": 1019.7,
+      "ghedi_hpa": 1019.8,
+      "delta_hpa": 0.1
     },
     {
       "time": "2026-12-09T22:00:00.000Z",
-      "bolzano_hpa": 1018.6,
-      "ghedi_hpa": 1018.8,
+      "bolzano_hpa": 1019.4,
+      "ghedi_hpa": 1019.6,
       "delta_hpa": 0.2
     },
     {
       "time": "2026-12-09T23:00:00.000Z",
-      "bolzano_hpa": 1018.4,
-      "ghedi_hpa": 1018.7,
-      "delta_hpa": 0.3
+      "bolzano_hpa": 1019.7,
+      "ghedi_hpa": 1019.2,
+      "delta_hpa": -0.5
     },
     {
       "time": "2026-12-10T00:00:00.000Z",
-      "bolzano_hpa": 1018.3,
-      "ghedi_hpa": 1018.5,
-      "delta_hpa": 0.2
+      "bolzano_hpa": 1020.0,
+      "ghedi_hpa": 1018.7,
+      "delta_hpa": -1.3
     },
     {
       "time": "2026-12-10T01:00:00.000Z",
-      "bolzano_hpa": 1018.2,
-      "ghedi_hpa": 1018.2,
-      "delta_hpa": 0.0
+      "bolzano_hpa": 1019.7,
+      "ghedi_hpa": 1018.5,
+      "delta_hpa": -1.2
     },
     {
       "time": "2026-12-10T02:00:00.000Z",
-      "bolzano_hpa": 1018.0,
-      "ghedi_hpa": 1017.5,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1019.5,
+      "ghedi_hpa": 1018.1,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-10T03:00:00.000Z",
-      "bolzano_hpa": 1017.6,
-      "ghedi_hpa": 1017.6,
-      "delta_hpa": 0.0
+      "bolzano_hpa": 1019.3,
+      "ghedi_hpa": 1017.7,
+      "delta_hpa": -1.6
     },
     {
       "time": "2026-12-10T04:00:00.000Z",
-      "bolzano_hpa": 1017.5,
-      "ghedi_hpa": 1017.3,
-      "delta_hpa": -0.2
+      "bolzano_hpa": 1019.1,
+      "ghedi_hpa": 1017.7,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-10T05:00:00.000Z",
-      "bolzano_hpa": 1017.6,
-      "ghedi_hpa": 1017.3,
-      "delta_hpa": -0.3
+      "bolzano_hpa": 1019.1,
+      "ghedi_hpa": 1017.1,
+      "delta_hpa": -2.0
     },
     {
       "time": "2026-12-10T06:00:00.000Z",
-      "bolzano_hpa": 1017.3,
-      "ghedi_hpa": 1016.8,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1019.1,
+      "ghedi_hpa": 1017.0,
+      "delta_hpa": -2.1
     },
     {
       "time": "2026-12-10T07:00:00.000Z",
-      "bolzano_hpa": 1017.4,
-      "ghedi_hpa": 1016.9,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1019.3,
+      "ghedi_hpa": 1017.0,
+      "delta_hpa": -2.3
     },
     {
       "time": "2026-12-10T08:00:00.000Z",
-      "bolzano_hpa": 1017.6,
-      "ghedi_hpa": 1017.1,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1019.2,
+      "ghedi_hpa": 1016.8,
+      "delta_hpa": -2.4
     },
     {
       "time": "2026-12-10T09:00:00.000Z",
-      "bolzano_hpa": 1017.7,
-      "ghedi_hpa": 1017.2,
-      "delta_hpa": -0.5
+      "bolzano_hpa": 1019.3,
+      "ghedi_hpa": 1017.0,
+      "delta_hpa": -2.3
     },
     {
       "time": "2026-12-10T10:00:00.000Z",
-      "bolzano_hpa": 1017.5,
-      "ghedi_hpa": 1017.3,
-      "delta_hpa": -0.2
+      "bolzano_hpa": 1018.7,
+      "ghedi_hpa": 1016.9,
+      "delta_hpa": -1.8
     },
     {
       "time": "2026-12-10T11:00:00.000Z",
-      "bolzano_hpa": 1017.3,
-      "ghedi_hpa": 1017.1,
-      "delta_hpa": -0.2
+      "bolzano_hpa": 1017.9,
+      "ghedi_hpa": 1016.5,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-10T12:00:00.000Z",
-      "bolzano_hpa": 1016.7,
-      "ghedi_hpa": 1017.1,
-      "delta_hpa": 0.4
+      "bolzano_hpa": 1017.1,
+      "ghedi_hpa": 1016.2,
+      "delta_hpa": -0.9
     },
     {
       "time": "2026-12-10T13:00:00.000Z",
-      "bolzano_hpa": 1016.2,
-      "ghedi_hpa": 1016.2,
-      "delta_hpa": 0.0
+      "bolzano_hpa": 1016.8,
+      "ghedi_hpa": 1015.7,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-10T14:00:00.000Z",
       "bolzano_hpa": 1016.5,
-      "ghedi_hpa": 1016.0,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-10T15:00:00.000Z",
-      "bolzano_hpa": 1016.7,
-      "ghedi_hpa": 1016.8,
-      "delta_hpa": 0.1
-    },
-    {
-      "time": "2026-12-10T16:00:00.000Z",
-      "bolzano_hpa": 1017.0,
-      "ghedi_hpa": 1016.6,
-      "delta_hpa": -0.4
-    },
-    {
-      "time": "2026-12-10T17:00:00.000Z",
-      "bolzano_hpa": 1017.2,
-      "ghedi_hpa": 1016.6,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-10T18:00:00.000Z",
-      "bolzano_hpa": 1018.1,
-      "ghedi_hpa": 1016.8,
+      "ghedi_hpa": 1015.2,
       "delta_hpa": -1.3
     },
     {
-      "time": "2026-12-10T19:00:00.000Z",
-      "bolzano_hpa": 1018.4,
-      "ghedi_hpa": 1016.5,
-      "delta_hpa": -1.9
+      "time": "2026-12-10T15:00:00.000Z",
+      "bolzano_hpa": 1016.0,
+      "ghedi_hpa": 1015.2,
+      "delta_hpa": -0.8
     },
     {
-      "time": "2026-12-10T20:00:00.000Z",
-      "bolzano_hpa": 1018.8,
-      "ghedi_hpa": 1016.5,
-      "delta_hpa": -2.3
+      "time": "2026-12-10T16:00:00.000Z",
+      "bolzano_hpa": 1016.3,
+      "ghedi_hpa": 1014.8,
+      "delta_hpa": -1.5
     },
     {
-      "time": "2026-12-10T21:00:00.000Z",
-      "bolzano_hpa": 1019.5,
-      "ghedi_hpa": 1016.6,
-      "delta_hpa": -2.9
+      "time": "2026-12-10T17:00:00.000Z",
+      "bolzano_hpa": 1015.7,
+      "ghedi_hpa": 1014.9,
+      "delta_hpa": -0.8
     },
     {
-      "time": "2026-12-10T22:00:00.000Z",
-      "bolzano_hpa": 1019.9,
-      "ghedi_hpa": 1017.6,
-      "delta_hpa": -2.3
-    },
-    {
-      "time": "2026-12-10T23:00:00.000Z",
-      "bolzano_hpa": 1020.2,
-      "ghedi_hpa": 1017.8,
-      "delta_hpa": -2.4
-    },
-    {
-      "time": "2026-12-11T00:00:00.000Z",
-      "bolzano_hpa": 1020.4,
-      "ghedi_hpa": 1018.0,
-      "delta_hpa": -2.4
-    },
-    {
-      "time": "2026-12-11T01:00:00.000Z",
-      "bolzano_hpa": 1019.3,
-      "ghedi_hpa": 1017.9,
-      "delta_hpa": -1.4
-    },
-    {
-      "time": "2026-12-11T02:00:00.000Z",
-      "bolzano_hpa": 1019.1,
-      "ghedi_hpa": 1017.4,
-      "delta_hpa": -1.7
-    },
-    {
-      "time": "2026-12-11T03:00:00.000Z",
-      "bolzano_hpa": 1019.3,
-      "ghedi_hpa": 1017.3,
-      "delta_hpa": -2.0
-    },
-    {
-      "time": "2026-12-11T04:00:00.000Z",
-      "bolzano_hpa": 1019.0,
-      "ghedi_hpa": 1016.9,
-      "delta_hpa": -2.1
-    },
-    {
-      "time": "2026-12-11T05:00:00.000Z",
-      "bolzano_hpa": 1019.0,
-      "ghedi_hpa": 1017.2,
-      "delta_hpa": -1.8
-    },
-    {
-      "time": "2026-12-11T06:00:00.000Z",
-      "bolzano_hpa": 1019.1,
-      "ghedi_hpa": 1017.0,
-      "delta_hpa": -2.1
-    },
-    {
-      "time": "2026-12-11T07:00:00.000Z",
-      "bolzano_hpa": 1019.1,
-      "ghedi_hpa": 1017.2,
-      "delta_hpa": -1.9
-    },
-    {
-      "time": "2026-12-11T08:00:00.000Z",
-      "bolzano_hpa": 1019.3,
-      "ghedi_hpa": 1017.6,
-      "delta_hpa": -1.7
-    },
-    {
-      "time": "2026-12-11T09:00:00.000Z",
-      "bolzano_hpa": 1019.7,
-      "ghedi_hpa": 1017.8,
-      "delta_hpa": -1.9
-    },
-    {
-      "time": "2026-12-11T10:00:00.000Z",
-      "bolzano_hpa": 1019.1,
-      "ghedi_hpa": 1018.0,
-      "delta_hpa": -1.1
-    },
-    {
-      "time": "2026-12-11T11:00:00.000Z",
-      "bolzano_hpa": 1018.5,
-      "ghedi_hpa": 1017.8,
-      "delta_hpa": -0.7
-    },
-    {
-      "time": "2026-12-11T12:00:00.000Z",
-      "bolzano_hpa": 1018.0,
-      "ghedi_hpa": 1017.7,
+      "time": "2026-12-10T18:00:00.000Z",
+      "bolzano_hpa": 1015.4,
+      "ghedi_hpa": 1015.1,
       "delta_hpa": -0.3
     },
     {
+      "time": "2026-12-10T19:00:00.000Z",
+      "bolzano_hpa": 1015.5,
+      "ghedi_hpa": 1014.8,
+      "delta_hpa": -0.7
+    },
+    {
+      "time": "2026-12-10T20:00:00.000Z",
+      "bolzano_hpa": 1015.7,
+      "ghedi_hpa": 1015.0,
+      "delta_hpa": -0.7
+    },
+    {
+      "time": "2026-12-10T21:00:00.000Z",
+      "bolzano_hpa": 1015.6,
+      "ghedi_hpa": 1014.9,
+      "delta_hpa": -0.7
+    },
+    {
+      "time": "2026-12-10T22:00:00.000Z",
+      "bolzano_hpa": 1014.9,
+      "ghedi_hpa": 1014.7,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-10T23:00:00.000Z",
+      "bolzano_hpa": 1014.6,
+      "ghedi_hpa": 1014.3,
+      "delta_hpa": -0.3
+    },
+    {
+      "time": "2026-12-11T00:00:00.000Z",
+      "bolzano_hpa": 1014.3,
+      "ghedi_hpa": 1014.3,
+      "delta_hpa": 0.0
+    },
+    {
+      "time": "2026-12-11T01:00:00.000Z",
+      "bolzano_hpa": 1014.2,
+      "ghedi_hpa": 1014.2,
+      "delta_hpa": 0.0
+    },
+    {
+      "time": "2026-12-11T02:00:00.000Z",
+      "bolzano_hpa": 1013.8,
+      "ghedi_hpa": 1013.6,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-11T03:00:00.000Z",
+      "bolzano_hpa": 1013.1,
+      "ghedi_hpa": 1013.5,
+      "delta_hpa": 0.4
+    },
+    {
+      "time": "2026-12-11T04:00:00.000Z",
+      "bolzano_hpa": 1012.7,
+      "ghedi_hpa": 1012.8,
+      "delta_hpa": 0.1
+    },
+    {
+      "time": "2026-12-11T05:00:00.000Z",
+      "bolzano_hpa": 1012.8,
+      "ghedi_hpa": 1012.2,
+      "delta_hpa": -0.6
+    },
+    {
+      "time": "2026-12-11T06:00:00.000Z",
+      "bolzano_hpa": 1012.7,
+      "ghedi_hpa": 1012.2,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-11T07:00:00.000Z",
+      "bolzano_hpa": 1012.8,
+      "ghedi_hpa": 1012.5,
+      "delta_hpa": -0.3
+    },
+    {
+      "time": "2026-12-11T08:00:00.000Z",
+      "bolzano_hpa": 1013.2,
+      "ghedi_hpa": 1012.7,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-11T09:00:00.000Z",
+      "bolzano_hpa": 1013.6,
+      "ghedi_hpa": 1012.8,
+      "delta_hpa": -0.8
+    },
+    {
+      "time": "2026-12-11T10:00:00.000Z",
+      "bolzano_hpa": 1013.4,
+      "ghedi_hpa": 1012.9,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-11T11:00:00.000Z",
+      "bolzano_hpa": 1013.1,
+      "ghedi_hpa": 1012.9,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-11T12:00:00.000Z",
+      "bolzano_hpa": 1012.5,
+      "ghedi_hpa": 1012.7,
+      "delta_hpa": 0.2
+    },
+    {
       "time": "2026-12-11T13:00:00.000Z",
-      "bolzano_hpa": 1017.7,
-      "ghedi_hpa": 1017.3,
+      "bolzano_hpa": 1012.6,
+      "ghedi_hpa": 1012.2,
       "delta_hpa": -0.4
     },
     {
       "time": "2026-12-11T14:00:00.000Z",
-      "bolzano_hpa": 1018.3,
-      "ghedi_hpa": 1016.9,
-      "delta_hpa": -1.4
+      "bolzano_hpa": 1012.7,
+      "ghedi_hpa": 1012.6,
+      "delta_hpa": -0.1
     },
     {
       "time": "2026-12-11T15:00:00.000Z",
-      "bolzano_hpa": 1018.4,
-      "ghedi_hpa": 1017.0,
-      "delta_hpa": -1.4
+      "bolzano_hpa": 1012.8,
+      "ghedi_hpa": 1012.5,
+      "delta_hpa": -0.3
     },
     {
       "time": "2026-12-11T16:00:00.000Z",
-      "bolzano_hpa": 1018.7,
-      "ghedi_hpa": 1017.3,
-      "delta_hpa": -1.4
+      "bolzano_hpa": 1013.1,
+      "ghedi_hpa": 1012.7,
+      "delta_hpa": -0.4
     },
     {
       "time": "2026-12-11T17:00:00.000Z",
-      "bolzano_hpa": 1019.4,
-      "ghedi_hpa": 1017.4,
-      "delta_hpa": -2.0
+      "bolzano_hpa": 1013.6,
+      "ghedi_hpa": 1012.5,
+      "delta_hpa": -1.1
     },
     {
       "time": "2026-12-11T18:00:00.000Z",
-      "bolzano_hpa": 1019.5,
-      "ghedi_hpa": 1017.6,
-      "delta_hpa": -1.9
+      "bolzano_hpa": 1014.6,
+      "ghedi_hpa": 1013.0,
+      "delta_hpa": -1.6
     },
     {
       "time": "2026-12-11T19:00:00.000Z",
-      "bolzano_hpa": 1019.9,
-      "ghedi_hpa": 1017.9,
-      "delta_hpa": -2.0
+      "bolzano_hpa": 1015.2,
+      "ghedi_hpa": 1013.0,
+      "delta_hpa": -2.2
     },
     {
       "time": "2026-12-11T20:00:00.000Z",
-      "bolzano_hpa": 1020.3,
-      "ghedi_hpa": 1018.1,
-      "delta_hpa": -2.2
+      "bolzano_hpa": 1015.1,
+      "ghedi_hpa": 1013.4,
+      "delta_hpa": -1.7
     },
     {
       "time": "2026-12-11T21:00:00.000Z",
-      "bolzano_hpa": 1020.1,
-      "ghedi_hpa": 1018.5,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-11T22:00:00.000Z",
-      "bolzano_hpa": 1020.4,
-      "ghedi_hpa": 1018.8,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-11T23:00:00.000Z",
-      "bolzano_hpa": 1020.9,
-      "ghedi_hpa": 1018.7,
-      "delta_hpa": -2.2
-    },
-    {
-      "time": "2026-12-12T00:00:00.000Z",
-      "bolzano_hpa": 1021.0,
-      "ghedi_hpa": 1018.7,
-      "delta_hpa": -2.3
-    },
-    {
-      "time": "2026-12-12T01:00:00.000Z",
-      "bolzano_hpa": 1021.0,
-      "ghedi_hpa": 1018.9,
+      "bolzano_hpa": 1015.7,
+      "ghedi_hpa": 1013.6,
       "delta_hpa": -2.1
     },
     {
+      "time": "2026-12-11T22:00:00.000Z",
+      "bolzano_hpa": 1015.9,
+      "ghedi_hpa": 1013.7,
+      "delta_hpa": -2.2
+    },
+    {
+      "time": "2026-12-11T23:00:00.000Z",
+      "bolzano_hpa": 1015.8,
+      "ghedi_hpa": 1012.8,
+      "delta_hpa": -3.0
+    },
+    {
+      "time": "2026-12-12T00:00:00.000Z",
+      "bolzano_hpa": 1016.4,
+      "ghedi_hpa": 1012.5,
+      "delta_hpa": -3.9
+    },
+    {
+      "time": "2026-12-12T01:00:00.000Z",
+      "bolzano_hpa": 1016.7,
+      "ghedi_hpa": 1012.7,
+      "delta_hpa": -4.0
+    },
+    {
       "time": "2026-12-12T02:00:00.000Z",
-      "bolzano_hpa": 1021.0,
-      "ghedi_hpa": 1019.0,
-      "delta_hpa": -2.0
+      "bolzano_hpa": 1016.1,
+      "ghedi_hpa": 1012.9,
+      "delta_hpa": -3.2
     },
     {
       "time": "2026-12-12T03:00:00.000Z",
-      "bolzano_hpa": 1021.7,
-      "ghedi_hpa": 1019.0,
-      "delta_hpa": -2.7
+      "bolzano_hpa": 1017.2,
+      "ghedi_hpa": 1012.9,
+      "delta_hpa": -4.3
     },
     {
       "time": "2026-12-12T04:00:00.000Z",
-      "bolzano_hpa": 1021.7,
-      "ghedi_hpa": 1019.1,
-      "delta_hpa": -2.6
+      "bolzano_hpa": 1016.6,
+      "ghedi_hpa": 1013.4,
+      "delta_hpa": -3.2
     },
     {
       "time": "2026-12-12T05:00:00.000Z",
-      "bolzano_hpa": 1021.9,
-      "ghedi_hpa": 1020.4,
-      "delta_hpa": -1.5
+      "bolzano_hpa": 1016.7,
+      "ghedi_hpa": 1014.6,
+      "delta_hpa": -2.1
     },
     {
       "time": "2026-12-12T06:00:00.000Z",
+      "bolzano_hpa": 1017.3,
+      "ghedi_hpa": 1014.9,
+      "delta_hpa": -2.4
+    },
+    {
+      "time": "2026-12-12T07:00:00.000Z",
+      "bolzano_hpa": 1017.3,
+      "ghedi_hpa": 1015.3,
+      "delta_hpa": -2.0
+    },
+    {
+      "time": "2026-12-12T08:00:00.000Z",
+      "bolzano_hpa": 1017.6,
+      "ghedi_hpa": 1015.4,
+      "delta_hpa": -2.2
+    },
+    {
+      "time": "2026-12-12T09:00:00.000Z",
+      "bolzano_hpa": 1017.9,
+      "ghedi_hpa": 1015.5,
+      "delta_hpa": -2.4
+    },
+    {
+      "time": "2026-12-12T10:00:00.000Z",
+      "bolzano_hpa": 1017.4,
+      "ghedi_hpa": 1015.6,
+      "delta_hpa": -1.8
+    },
+    {
+      "time": "2026-12-12T11:00:00.000Z",
+      "bolzano_hpa": 1016.8,
+      "ghedi_hpa": 1015.6,
+      "delta_hpa": -1.2
+    },
+    {
+      "time": "2026-12-12T12:00:00.000Z",
+      "bolzano_hpa": 1016.8,
+      "ghedi_hpa": 1015.7,
+      "delta_hpa": -1.1
+    },
+    {
+      "time": "2026-12-12T13:00:00.000Z",
+      "bolzano_hpa": 1016.5,
+      "ghedi_hpa": 1015.4,
+      "delta_hpa": -1.1
+    },
+    {
+      "time": "2026-12-12T14:00:00.000Z",
+      "bolzano_hpa": 1016.6,
+      "ghedi_hpa": 1015.6,
+      "delta_hpa": -1.0
+    },
+    {
+      "time": "2026-12-12T15:00:00.000Z",
+      "bolzano_hpa": 1016.4,
+      "ghedi_hpa": 1015.7,
+      "delta_hpa": -0.7
+    },
+    {
+      "time": "2026-12-12T16:00:00.000Z",
+      "bolzano_hpa": 1016.8,
+      "ghedi_hpa": 1015.9,
+      "delta_hpa": -0.9
+    },
+    {
+      "time": "2026-12-12T17:00:00.000Z",
+      "bolzano_hpa": 1017.1,
+      "ghedi_hpa": 1016.3,
+      "delta_hpa": -0.8
+    },
+    {
+      "time": "2026-12-12T18:00:00.000Z",
+      "bolzano_hpa": 1017.9,
+      "ghedi_hpa": 1016.8,
+      "delta_hpa": -1.1
+    },
+    {
+      "time": "2026-12-12T19:00:00.000Z",
+      "bolzano_hpa": 1018.0,
+      "ghedi_hpa": 1017.1,
+      "delta_hpa": -0.9
+    },
+    {
+      "time": "2026-12-12T20:00:00.000Z",
+      "bolzano_hpa": 1018.6,
+      "ghedi_hpa": 1017.3,
+      "delta_hpa": -1.3
+    },
+    {
+      "time": "2026-12-12T21:00:00.000Z",
+      "bolzano_hpa": 1019.3,
+      "ghedi_hpa": 1017.6,
+      "delta_hpa": -1.7
+    },
+    {
+      "time": "2026-12-12T22:00:00.000Z",
+      "bolzano_hpa": 1019.6,
+      "ghedi_hpa": 1018.0,
+      "delta_hpa": -1.6
+    },
+    {
+      "time": "2026-12-12T23:00:00.000Z",
+      "bolzano_hpa": 1020.4,
+      "ghedi_hpa": 1018.0,
+      "delta_hpa": -2.4
+    },
+    {
+      "time": "2026-12-13T00:00:00.000Z",
+      "bolzano_hpa": 1020.6,
+      "ghedi_hpa": 1018.1,
+      "delta_hpa": -2.5
+    },
+    {
+      "time": "2026-12-13T01:00:00.000Z",
+      "bolzano_hpa": 1020.8,
+      "ghedi_hpa": 1017.8,
+      "delta_hpa": -3.0
+    },
+    {
+      "time": "2026-12-13T02:00:00.000Z",
+      "bolzano_hpa": 1020.9,
+      "ghedi_hpa": 1017.8,
+      "delta_hpa": -3.1
+    },
+    {
+      "time": "2026-12-13T03:00:00.000Z",
+      "bolzano_hpa": 1021.3,
+      "ghedi_hpa": 1017.9,
+      "delta_hpa": -3.4
+    },
+    {
+      "time": "2026-12-13T04:00:00.000Z",
+      "bolzano_hpa": 1021.3,
+      "ghedi_hpa": 1018.1,
+      "delta_hpa": -3.2
+    },
+    {
+      "time": "2026-12-13T05:00:00.000Z",
+      "bolzano_hpa": 1021.4,
+      "ghedi_hpa": 1019.5,
+      "delta_hpa": -1.9
+    },
+    {
+      "time": "2026-12-13T06:00:00.000Z",
+      "bolzano_hpa": 1021.5,
+      "ghedi_hpa": 1019.7,
+      "delta_hpa": -1.8
+    },
+    {
+      "time": "2026-12-13T07:00:00.000Z",
+      "bolzano_hpa": 1022.1,
+      "ghedi_hpa": 1019.8,
+      "delta_hpa": -2.3
+    },
+    {
+      "time": "2026-12-13T08:00:00.000Z",
+      "bolzano_hpa": 1022.3,
+      "ghedi_hpa": 1020.0,
+      "delta_hpa": -2.3
+    },
+    {
+      "time": "2026-12-13T09:00:00.000Z",
+      "bolzano_hpa": 1022.3,
+      "ghedi_hpa": 1020.2,
+      "delta_hpa": -2.1
+    },
+    {
+      "time": "2026-12-13T10:00:00.000Z",
+      "bolzano_hpa": 1022.3,
+      "ghedi_hpa": 1020.4,
+      "delta_hpa": -1.9
+    },
+    {
+      "time": "2026-12-13T11:00:00.000Z",
+      "bolzano_hpa": 1021.7,
+      "ghedi_hpa": 1020.4,
+      "delta_hpa": -1.3
+    },
+    {
+      "time": "2026-12-13T12:00:00.000Z",
+      "bolzano_hpa": 1021.1,
+      "ghedi_hpa": 1020.9,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-13T13:00:00.000Z",
+      "bolzano_hpa": 1020.9,
+      "ghedi_hpa": 1020.4,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-13T14:00:00.000Z",
+      "bolzano_hpa": 1020.9,
+      "ghedi_hpa": 1020.1,
+      "delta_hpa": -0.8
+    },
+    {
+      "time": "2026-12-13T15:00:00.000Z",
+      "bolzano_hpa": 1020.9,
+      "ghedi_hpa": 1020.3,
+      "delta_hpa": -0.6
+    },
+    {
+      "time": "2026-12-13T16:00:00.000Z",
+      "bolzano_hpa": 1021.0,
+      "ghedi_hpa": 1020.5,
+      "delta_hpa": -0.5
+    },
+    {
+      "time": "2026-12-13T17:00:00.000Z",
+      "bolzano_hpa": 1021.3,
+      "ghedi_hpa": 1019.7,
+      "delta_hpa": -1.6
+    },
+    {
+      "time": "2026-12-13T18:00:00.000Z",
+      "bolzano_hpa": 1021.7,
+      "ghedi_hpa": 1020.1,
+      "delta_hpa": -1.6
+    },
+    {
+      "time": "2026-12-13T19:00:00.000Z",
+      "bolzano_hpa": 1022.0,
+      "ghedi_hpa": 1020.4,
+      "delta_hpa": -1.6
+    },
+    {
+      "time": "2026-12-13T20:00:00.000Z",
+      "bolzano_hpa": 1022.2,
+      "ghedi_hpa": 1020.5,
+      "delta_hpa": -1.7
+    },
+    {
+      "time": "2026-12-13T21:00:00.000Z",
+      "bolzano_hpa": 1022.0,
+      "ghedi_hpa": 1020.7,
+      "delta_hpa": -1.3
+    },
+    {
+      "time": "2026-12-13T22:00:00.000Z",
+      "bolzano_hpa": 1022.0,
+      "ghedi_hpa": 1020.7,
+      "delta_hpa": -1.3
+    },
+    {
+      "time": "2026-12-13T23:00:00.000Z",
+      "bolzano_hpa": 1021.9,
+      "ghedi_hpa": 1020.8,
+      "delta_hpa": -1.1
+    },
+    {
+      "time": "2026-12-14T00:00:00.000Z",
       "bolzano_hpa": 1022.3,
       "ghedi_hpa": 1020.7,
       "delta_hpa": -1.6
     },
     {
-      "time": "2026-12-12T07:00:00.000Z",
-      "bolzano_hpa": 1022.6,
-      "ghedi_hpa": 1021.3,
-      "delta_hpa": -1.3
-    },
-    {
-      "time": "2026-12-12T08:00:00.000Z",
-      "bolzano_hpa": 1023.0,
-      "ghedi_hpa": 1021.7,
-      "delta_hpa": -1.3
-    },
-    {
-      "time": "2026-12-12T09:00:00.000Z",
-      "bolzano_hpa": 1023.1,
-      "ghedi_hpa": 1022.0,
-      "delta_hpa": -1.1
-    },
-    {
-      "time": "2026-12-12T10:00:00.000Z",
-      "bolzano_hpa": 1022.6,
-      "ghedi_hpa": 1022.3,
-      "delta_hpa": -0.3
-    },
-    {
-      "time": "2026-12-12T11:00:00.000Z",
-      "bolzano_hpa": 1022.3,
-      "ghedi_hpa": 1022.4,
-      "delta_hpa": 0.1
-    },
-    {
-      "time": "2026-12-12T12:00:00.000Z",
-      "bolzano_hpa": 1021.5,
-      "ghedi_hpa": 1022.3,
-      "delta_hpa": 0.8
-    },
-    {
-      "time": "2026-12-12T13:00:00.000Z",
-      "bolzano_hpa": 1021.1,
-      "ghedi_hpa": 1022.1,
-      "delta_hpa": 1.0
-    },
-    {
-      "time": "2026-12-12T14:00:00.000Z",
-      "bolzano_hpa": 1021.3,
-      "ghedi_hpa": 1022.0,
-      "delta_hpa": 0.7
-    },
-    {
-      "time": "2026-12-12T15:00:00.000Z",
-      "bolzano_hpa": 1021.8,
-      "ghedi_hpa": 1022.3,
-      "delta_hpa": 0.5
-    },
-    {
-      "time": "2026-12-12T16:00:00.000Z",
-      "bolzano_hpa": 1022.5,
-      "ghedi_hpa": 1022.3,
-      "delta_hpa": -0.2
-    },
-    {
-      "time": "2026-12-12T17:00:00.000Z",
-      "bolzano_hpa": 1022.8,
-      "ghedi_hpa": 1021.3,
-      "delta_hpa": -1.5
-    },
-    {
-      "time": "2026-12-12T18:00:00.000Z",
-      "bolzano_hpa": 1022.1,
-      "ghedi_hpa": 1021.6,
-      "delta_hpa": -0.5
-    },
-    {
-      "time": "2026-12-12T19:00:00.000Z",
-      "bolzano_hpa": 1023.6,
-      "ghedi_hpa": 1022.0,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-12T20:00:00.000Z",
-      "bolzano_hpa": 1023.0,
-      "ghedi_hpa": 1022.1,
-      "delta_hpa": -0.9
-    },
-    {
-      "time": "2026-12-12T21:00:00.000Z",
-      "bolzano_hpa": 1025.1,
-      "ghedi_hpa": 1022.4,
-      "delta_hpa": -2.7
-    },
-    {
-      "time": "2026-12-12T22:00:00.000Z",
-      "bolzano_hpa": 1025.3,
-      "ghedi_hpa": 1022.7,
-      "delta_hpa": -2.6
-    },
-    {
-      "time": "2026-12-12T23:00:00.000Z",
-      "bolzano_hpa": 1025.2,
-      "ghedi_hpa": 1022.7,
-      "delta_hpa": -2.5
-    },
-    {
-      "time": "2026-12-13T00:00:00.000Z",
-      "bolzano_hpa": 1025.1,
-      "ghedi_hpa": 1022.8,
-      "delta_hpa": -2.3
-    },
-    {
-      "time": "2026-12-13T01:00:00.000Z",
-      "bolzano_hpa": 1025.1,
-      "ghedi_hpa": 1022.5,
-      "delta_hpa": -2.6
-    },
-    {
-      "time": "2026-12-13T02:00:00.000Z",
-      "bolzano_hpa": 1025.1,
-      "ghedi_hpa": 1022.6,
-      "delta_hpa": -2.5
-    },
-    {
-      "time": "2026-12-13T03:00:00.000Z",
-      "bolzano_hpa": 1025.6,
-      "ghedi_hpa": 1022.6,
-      "delta_hpa": -3.0
-    },
-    {
-      "time": "2026-12-13T04:00:00.000Z",
-      "bolzano_hpa": 1025.6,
-      "ghedi_hpa": 1022.9,
-      "delta_hpa": -2.7
-    },
-    {
-      "time": "2026-12-13T05:00:00.000Z",
-      "bolzano_hpa": 1025.7,
-      "ghedi_hpa": 1023.9,
-      "delta_hpa": -1.8
-    },
-    {
-      "time": "2026-12-13T06:00:00.000Z",
-      "bolzano_hpa": 1025.9,
-      "ghedi_hpa": 1024.0,
-      "delta_hpa": -1.9
-    },
-    {
-      "time": "2026-12-13T07:00:00.000Z",
-      "bolzano_hpa": 1026.7,
-      "ghedi_hpa": 1024.2,
-      "delta_hpa": -2.5
-    },
-    {
-      "time": "2026-12-13T08:00:00.000Z",
-      "bolzano_hpa": 1026.8,
-      "ghedi_hpa": 1024.5,
-      "delta_hpa": -2.3
-    },
-    {
-      "time": "2026-12-13T09:00:00.000Z",
-      "bolzano_hpa": 1026.8,
-      "ghedi_hpa": 1024.7,
-      "delta_hpa": -2.1
-    },
-    {
-      "time": "2026-12-13T10:00:00.000Z",
-      "bolzano_hpa": 1026.6,
-      "ghedi_hpa": 1025.8,
-      "delta_hpa": -0.8
-    },
-    {
-      "time": "2026-12-13T11:00:00.000Z",
-      "bolzano_hpa": 1025.9,
-      "ghedi_hpa": 1025.8,
-      "delta_hpa": -0.1
-    },
-    {
-      "time": "2026-12-13T12:00:00.000Z",
-      "bolzano_hpa": 1025.0,
-      "ghedi_hpa": 1024.2,
-      "delta_hpa": -0.8
-    },
-    {
-      "time": "2026-12-13T13:00:00.000Z",
-      "bolzano_hpa": 1024.4,
-      "ghedi_hpa": 1023.8,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-13T14:00:00.000Z",
-      "bolzano_hpa": 1024.5,
-      "ghedi_hpa": 1023.5,
-      "delta_hpa": -1.0
-    },
-    {
-      "time": "2026-12-13T15:00:00.000Z",
-      "bolzano_hpa": 1024.8,
-      "ghedi_hpa": 1023.3,
-      "delta_hpa": -1.5
-    },
-    {
-      "time": "2026-12-13T16:00:00.000Z",
-      "bolzano_hpa": 1025.1,
-      "ghedi_hpa": 1024.5,
-      "delta_hpa": -0.6
-    },
-    {
-      "time": "2026-12-13T17:00:00.000Z",
-      "bolzano_hpa": 1024.3,
-      "ghedi_hpa": 1022.7,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-13T18:00:00.000Z",
-      "bolzano_hpa": 1024.7,
-      "ghedi_hpa": 1023.0,
-      "delta_hpa": -1.7
-    },
-    {
-      "time": "2026-12-13T19:00:00.000Z",
-      "bolzano_hpa": 1024.9,
-      "ghedi_hpa": 1023.3,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-13T20:00:00.000Z",
-      "bolzano_hpa": 1025.2,
-      "ghedi_hpa": 1023.7,
-      "delta_hpa": -1.5
-    },
-    {
-      "time": "2026-12-13T21:00:00.000Z",
-      "bolzano_hpa": 1025.5,
-      "ghedi_hpa": 1023.9,
-      "delta_hpa": -1.6
-    },
-    {
-      "time": "2026-12-13T22:00:00.000Z",
-      "bolzano_hpa": 1025.6,
-      "ghedi_hpa": 1024.1,
-      "delta_hpa": -1.5
-    },
-    {
-      "time": "2026-12-13T23:00:00.000Z",
-      "bolzano_hpa": 1025.6,
-      "ghedi_hpa": 1024.1,
-      "delta_hpa": -1.5
-    },
-    {
-      "time": "2026-12-14T00:00:00.000Z",
-      "bolzano_hpa": 1025.7,
-      "ghedi_hpa": 1024.1,
-      "delta_hpa": -1.6
-    },
-    {
       "time": "2026-12-14T01:00:00.000Z",
-      "bolzano_hpa": 1025.6,
-      "ghedi_hpa": 1024.1,
-      "delta_hpa": -1.5
+      "bolzano_hpa": 1022.2,
+      "ghedi_hpa": 1020.8,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-14T02:00:00.000Z",
-      "bolzano_hpa": 1025.5,
-      "ghedi_hpa": 1024.0,
+      "bolzano_hpa": 1022.1,
+      "ghedi_hpa": 1020.6,
       "delta_hpa": -1.5
     },
     {
       "time": "2026-12-14T03:00:00.000Z",
-      "bolzano_hpa": 1025.3,
-      "ghedi_hpa": 1024.0,
-      "delta_hpa": -1.3
+      "bolzano_hpa": 1022.0,
+      "ghedi_hpa": 1020.5,
+      "delta_hpa": -1.5
     },
     {
       "time": "2026-12-14T04:00:00.000Z",
-      "bolzano_hpa": 1025.2,
-      "ghedi_hpa": 1023.9,
-      "delta_hpa": -1.3
+      "bolzano_hpa": 1022.0,
+      "ghedi_hpa": 1020.3,
+      "delta_hpa": -1.7
     },
     {
       "time": "2026-12-14T05:00:00.000Z",
-      "bolzano_hpa": 1016.5,
-      "ghedi_hpa": 1014.5,
-      "delta_hpa": -2.0
+      "bolzano_hpa": 1019.4,
+      "ghedi_hpa": 1018.0,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-14T06:00:00.000Z",
-      "bolzano_hpa": 1016.7,
-      "ghedi_hpa": 1014.5,
-      "delta_hpa": -2.2
+      "bolzano_hpa": 1019.5,
+      "ghedi_hpa": 1018.1,
+      "delta_hpa": -1.4
     },
     {
       "time": "2026-12-14T07:00:00.000Z",
-      "bolzano_hpa": 1017.0,
-      "ghedi_hpa": 1014.7,
-      "delta_hpa": -2.3
+      "bolzano_hpa": 1019.0,
+      "ghedi_hpa": 1018.3,
+      "delta_hpa": -0.7
     },
     {
       "time": "2026-12-14T08:00:00.000Z",
-      "bolzano_hpa": 1016.9,
-      "ghedi_hpa": 1014.9,
-      "delta_hpa": -2.0
+      "bolzano_hpa": 1019.0,
+      "ghedi_hpa": 1018.5,
+      "delta_hpa": -0.5
     },
     {
       "time": "2026-12-14T09:00:00.000Z",
-      "bolzano_hpa": 1017.0,
-      "ghedi_hpa": 1015.2,
-      "delta_hpa": -1.8
+      "bolzano_hpa": 1018.5,
+      "ghedi_hpa": 1018.8,
+      "delta_hpa": 0.3
     },
     {
       "time": "2026-12-14T10:00:00.000Z",
-      "bolzano_hpa": 1016.6,
-      "ghedi_hpa": 1015.3,
-      "delta_hpa": -1.3
+      "bolzano_hpa": 1018.0,
+      "ghedi_hpa": 1018.9,
+      "delta_hpa": 0.9
+    },
+    {
+      "time": "2026-12-14T11:00:00.000Z",
+      "bolzano_hpa": 1017.7,
+      "ghedi_hpa": 1018.8,
+      "delta_hpa": 1.1
+    },
+    {
+      "time": "2026-12-14T12:00:00.000Z",
+      "bolzano_hpa": 1017.0,
+      "ghedi_hpa": 1018.3,
+      "delta_hpa": 1.3
+    },
+    {
+      "time": "2026-12-14T13:00:00.000Z",
+      "bolzano_hpa": 1016.5,
+      "ghedi_hpa": 1017.9,
+      "delta_hpa": 1.4
+    },
+    {
+      "time": "2026-12-14T14:00:00.000Z",
+      "bolzano_hpa": 1017.1,
+      "ghedi_hpa": 1017.6,
+      "delta_hpa": 0.5
+    },
+    {
+      "time": "2026-12-14T15:00:00.000Z",
+      "bolzano_hpa": 1016.9,
+      "ghedi_hpa": 1017.5,
+      "delta_hpa": 0.6
+    },
+    {
+      "time": "2026-12-14T16:00:00.000Z",
+      "bolzano_hpa": 1017.2,
+      "ghedi_hpa": 1017.7,
+      "delta_hpa": 0.5
+    },
+    {
+      "time": "2026-12-14T17:00:00.000Z",
+      "bolzano_hpa": 1016.9,
+      "ghedi_hpa": 1016.7,
+      "delta_hpa": -0.2
+    },
+    {
+      "time": "2026-12-14T18:00:00.000Z",
+      "bolzano_hpa": 1017.3,
+      "ghedi_hpa": 1016.9,
+      "delta_hpa": -0.4
+    },
+    {
+      "time": "2026-12-14T19:00:00.000Z",
+      "bolzano_hpa": 1017.6,
+      "ghedi_hpa": 1017.5,
+      "delta_hpa": -0.1
+    },
+    {
+      "time": "2026-12-14T20:00:00.000Z",
+      "bolzano_hpa": 1018.0,
+      "ghedi_hpa": 1017.7,
+      "delta_hpa": -0.3
+    },
+    {
+      "time": "2026-12-14T21:00:00.000Z",
+      "bolzano_hpa": 1018.2,
+      "ghedi_hpa": 1017.9,
+      "delta_hpa": -0.3
+    },
+    {
+      "time": "2026-12-14T22:00:00.000Z",
+      "bolzano_hpa": 1018.4,
+      "ghedi_hpa": 1018.0,
+      "delta_hpa": -0.4
     }
   ]
 }
