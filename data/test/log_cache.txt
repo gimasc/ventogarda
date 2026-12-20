@@ -1,5 +1,3 @@
-2026-10-09 16:34Z  torbole: OK (icon2i: si')
-2026-10-09 16:34Z  malcesine: OK (icon2i: si')
 2026-10-09 21:16Z  torbole: OK (icon2i: si')
 2026-10-09 21:16Z  malcesine: OK (icon2i: si')
 2026-10-10 01:15Z  torbole: OK (icon2i: si')
@@ -498,3 +496,5 @@
 2026-12-20 01:26Z  malcesine: OK (icon2i: si')
 2026-12-20 07:05Z  torbole: OK (icon2i: si')
 2026-12-20 07:05Z  malcesine: OK (icon2i: si')
+2026-12-20 13:46Z  torbole: OK (icon2i: si')
+2026-12-20 13:46Z  malcesine: OK (icon2i: si')
